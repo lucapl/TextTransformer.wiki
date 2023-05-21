@@ -1,1 +1,1 @@
-![SequenceDiagram1](https://github.com/lucapl/TextTransformer/assets/107052397/3a3ef2cf-9fdd-4804-804e-c730233796f7)
+![SequenceDiagram3](https://github.com/lucapl/TextTransformer/assets/107052397/d5e88ad1-d70a-456e-984a-299eb5f607d7)
