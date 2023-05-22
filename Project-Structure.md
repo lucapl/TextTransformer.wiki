@@ -1,3 +1,6 @@
+# UML diagram
+
+Blank classes are planned classes
 
 
-![textConverter3](https://github.com/lucapl/TextTransformer/assets/107052397/7e0b30df-9c55-4a33-96da-e84a4d33e366)
+![uml_diagram](https://github.com/lucapl/TextTransformer/assets/107052397/75f5756c-408f-4946-bcbe-12fcf722a0af)
