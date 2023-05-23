@@ -3,4 +3,4 @@
 Blank classes are planned classes
 
 
-![uml_diagram](https://github.com/lucapl/TextTransformer/assets/107052397/75f5756c-408f-4946-bcbe-12fcf722a0af)
+![uml_final](https://github.com/lucapl/TextTransformer/assets/107052397/5f45a023-95a4-4ff8-910d-0940f3a5964d)
